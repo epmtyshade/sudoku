@@ -1,0 +1,21 @@
+# Скомпилированные классы
+bin/
+out/
+target/
+*.class
+
+# Данные игры (сериализация)
+*.dat
+bin/sudoku_save.dat
+bin/sudoku_stats.dat
+
+# IDE
+.idea/
+*.iml
+.vscode/*
+!.vscode/settings.json
+
+# ОС
+Thumbs.db
+desktop.ini
+.DS_Store
